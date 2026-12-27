@@ -302,7 +302,7 @@ $('#book').onclick=()=>{opened=true;play();$('#open').classList.add('go');docume
 (async()=>{document.body.style.overflow='hidden';
  const wait=ms=>new Promise(r=>setTimeout(r,ms));
  await Promise.all(['rose','mari','gan'].map(raster));decorate();render();
- $('#hero').style.backgroundImage=`url("${HERO}")`;
+ // $('#hero').style.backgroundImage=`url("${HERO}")`;
  await Promise.race([wait(7000),Promise.all([
   document.fonts.load('700 20px "Playfair Display"'),document.fonts.load('400 20px "Noto Serif Gujarati"','અ'),document.fonts.load('400 14px Montserrat'),
   ...PHOTOS.filter(p=>p.src).map(p=>img(p.src)),
